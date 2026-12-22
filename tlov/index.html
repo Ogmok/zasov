@@ -21,7 +21,8 @@
 <section class="hero"><div class="wrap split">
 <div class="pitch"><h1>Молодь стерляди и осетра для вашего водоёма</h1>
 <p class="lead">Зарыбляем и обследуем водоёмы для хозяйств и институтов Азово-Черноморского бассейна.</p>
-<p><a class="btn cta" href="#request">Оставить заявку</a> <a class="btn line" href="#catalog">Смотреть молодь</a></p></div>
+<p><a class="btn cta" href="#request">Оставить заявку</a> <a class="btn line" href="#catalog">Смотреть молодь</a></p>
+<ul class="ticks"><li>Цены открыты на сайте</li><li>Стерлядь из аквакультуры</li><li>Разрешения проверяем заранее</li></ul></div>
 <form class="calc" id="calc" onsubmit="return false">
 <h2>Сколько стоит молодь</h2>
 <fieldset><legend>Вид рыбы</legend>
@@ -29,6 +30,7 @@
 <label class="pick"><input type="radio" name="fish" value="sturgeon" data-price="120" data-min="5000" data-name="Русский осётр"><span>Русский осётр<small>120 ₽ за особь</small></span></label></fieldset>
 <label for="qty">Количество мальков</label>
 <input id="qty" type="number" inputmode="numeric" min="1" step="100" value="5000">
+<div class="presets" role="group" aria-label="Готовые объёмы"><button type="button" data-q="1000">1 000</button><button type="button" data-q="5000">5 000</button><button type="button" data-q="10000">10 000</button><button type="button" data-q="20000">20 000</button></div>
 <input id="range" type="range" min="1000" max="30000" step="500" value="5000" aria-label="Количество мальков, ползунок">
 <output id="sum" aria-live="polite">425 000 ₽</output>
 <p id="hint">Цена молоди по каталогу. Итог с доставкой уточним по заявке.</p>
@@ -41,6 +43,7 @@
 <path class="f-line" d="M150 72 C166 86 166 104 150 118 M78 102 q-4 16 -14 22 M90 104 q-2 18 -10 26 M102 107 q0 16 -6 26"/>
 <circle class="f-eye" cx="112" cy="82" r="5"/></svg></div><svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C200 60 400 0 600 26 S1000 56 1200 20 V60 H0Z"/></svg></section>
 
+<section class="wrap"><h2>С какой задачей вы пришли?</h2><div class="who"><a href="#request" data-need="Зарыбление водоёмов"><small>Рыбоводное хозяйство</small><b>Нужна молодь для пруда или водохранилища</b><span>Подобрать молодь</span></a><a href="#request" data-need="Ихтиологическое обследование"><small>Институт или заповедник</small><b>Нужно узнать, какая рыба живёт в водоёме</b><span>Заказать обследование</span></a><a href="#request" data-need="Доставка рыбы в океанариумы"><small>Океанариум</small><b>Нужно доставить живую рыбу</b><span>Заказать доставку</span></a><a href="#request" data-need="Учебный выезд"><small>Вуз</small><b>Нужна практика для студентов</b><span>Записать группу</span></a></div></section>
 <section class="wrap" id="catalog"><h2>Молодь в наличии по каталогу</h2><div class="species">
 <article class="sp"><div class="tank"><svg class="fish " viewBox="0 0 540 190" aria-hidden="true">
 <path class="f-body" d="M8 92 C60 88 98 72 142 64 C230 46 350 58 448 90 L520 40 C514 70 500 92 486 104 C496 112 500 124 500 134 C480 122 462 114 446 110 C360 136 240 140 150 120 C112 112 92 104 78 102 C54 100 30 98 8 92Z"/>
@@ -68,11 +71,13 @@
 <p class="phone"><a href="tel:+78614151234">+7 (86141) 5-12-34</a></p>
 <p><a href="about.html#files">Презентация и профайл компании</a></p></div>
 <form id="lead">
-<label>Имя или организация<input name="who" required autocomplete="organization"></label>
+<div class="presets" role="group" aria-label="Тема заявки"><button type="button" data-need="Молодь для зарыбления">Молодь</button><button type="button" data-need="Ихтиологическое обследование">Обследование</button><button type="button" data-need="Доставка рыбы в океанариумы">Доставка</button><button type="button" data-need="Учебный выезд">Учебный выезд</button></div>
+<label>Что нужно<textarea name="need" rows="3" required placeholder="Например: стерлядь, 5 000 мальков, пруд 1 га"></textarea></label>
+<label>Как к вам обращаться<input name="who" required autocomplete="name"></label>
 <label>Телефон или почта<input name="contact" required></label>
-<label>Что нужно<textarea name="need" rows="4" required></textarea></label>
-<button class="btn cta wide">Отправить письмом</button>
-<p class="small">Откроется ваша почтовая программа с готовым письмом на info@tlovrr.ru.</p>
+<button class="btn cta wide">Отправить заявку письмом</button>
+<button type="button" class="btn ghost wide" id="copy">Скопировать текст заявки</button>
+<p class="small" id="status" role="status">Откроется ваша почта с готовым письмом на info@tlovrr.ru. Если не открылась, скопируйте текст и отправьте сами.</p>
 </form></div></section>
 <section class="wrap"><h2>Новости</h2><div class="news">
 <article><time datetime="2026-12-18">18 декабря</time><p>Подготовили <a href="about.html#files">презентацию для партнёров</a> к выставке в Токио.</p></article>
