@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10242f;background:#f3f7f8}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid #d5e1e5}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;text-decoration:none;color:inherit}
+.brand img{height:44px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{text-decoration:none;color:#3d5661}
+nav a[aria-current]{color:#0b6e80;border-bottom:2px solid}
+a{color:#0b6e80}
+main.wrap{padding-top:32px;padding-bottom:48px;min-height:60vh}
+h1{line-height:1.2;font-size:clamp(28px,5vw,42px)}
+h2{margin-top:36px;line-height:1.3}
+.hero{background:linear-gradient(135deg,#06374a,#0b6e80);color:#fff;padding:40px 28px;border-radius:14px}
+.hero h1{margin:4px 0}
+.btn{display:inline-block;margin:6px 6px 6px 0;padding:10px 18px;border-radius:8px;background:#0b6e80;color:#fff;text-decoration:none}
+.hero .btn{background:#fff;color:#06374a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid #d5e1e5;border-radius:12px;padding:20px;color:inherit;text-decoration:none}
+.card img{width:100%;height:180px;object-fit:contain}
+.price{font-weight:700;font-size:20px}
+time{color:#5b737d;font-size:14px}
+article p{margin-top:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:12px;border:1px solid #d5e1e5}
+.person{display:flex;flex-wrap:wrap;gap:24px}
+.person img{width:220px;max-width:100%;border-radius:12px;align-self:flex-start}
+.person>div{flex:1;min-width:240px}
+.doc{background:#fff;border:1px solid #d5e1e5;padding:32px 24px}
+.doc h1{text-align:center}
+.doc h1 small{font-size:.5em;font-weight:500}
+.approve{text-align:right}
+.center{text-align:center}
+footer{background:#06374a;color:#d9e9ee;padding:20px 0}
+footer a{color:#fff}
+footer .note{border-top:1px solid #2b5b6c;padding-top:12px;text-align:center}
+.doc .note{margin-top:40px;font-style:italic}
