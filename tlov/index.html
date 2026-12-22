@@ -4,28 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Главная | Тлов редких рыб</title>
+<title>Молодь стерляди и осетра, зарыбление | Тлов редких рыб</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="index.html"><img src="https://tlov-ryb.lovable.app/__l5e/assets-v1/b184a743-0485-446e-9044-606ec3c4de8f/logo.png" alt="">Тлов редких рыб</a>
 <nav><a href="index.html" aria-current=page>Главная</a><a href="about.html">О компании</a><a href="services.html">Услуги</a><a href="catalog.html">Каталог</a><a href="charter.html">Устав</a><a href="contacts.html">Контакты</a></nav>
+<a class="btn cta" href="index.html#request">Оставить заявку</a>
 </div></header>
-<main class="wrap">
+<main class="home">
 
-<section class="hero"><p>Геленджик · Чёрное море</p><h1>Исследования водоёмов</h1>
-<p>Изучаем состав рыб в водоёмах, берём пробы и выпускаем рыбу обратно. Занимаемся зарыблением и выращиваем молодь стерляди и русского осетра.</p>
-<a class="btn" href="services.html">Услуги и цены</a></section>
-<div class="grid">
-<a class="card" href="services.html"><h3>Зарыбление водоёмов</h3><p>Выпуск молоди, от 65 000 ₽ за 1 000 особей.</p></a>
-<a class="card" href="catalog.html"><h3>Каталог молоди</h3><p>Стерлядь и русский осётр для рыбоводных хозяйств.</p></a>
-<a class="card" href="about.html#files"><h3>Партнёрам</h3><p>Презентация и профайл компании.</p></a>
-</div>
-<h2>Новости</h2>
-<article><time>18.12.2026</time><p>Подготовили материалы к выставке в Токио. Презентация для партнёров лежит в разделе <a href="about.html#files">«О компании»</a>.</p></article>
-<article><time>10.12.2026</time><p>Открыта запись на учебные выезды для групп до 12 человек. Студенты учатся определять виды рыб, измерять и метить особей. В заявке укажите вуз и число участников.</p></article>
-<article><time>02.12.2026</time><p>В <a href="catalog.html">каталог</a> добавлены масса молоди и цены на стерлядь и русского осетра.</p></article>
+<section class="hero"><div class="wrap split">
+<div><h1>Молодь стерляди и осетра для вашего водоёма</h1>
+<p class="lead">Зарыбляем и обследуем водоёмы для хозяйств и институтов Азово-Черноморского бассейна.</p>
+<p><a class="btn cta" href="#request">Оставить заявку</a> <a class="btn ghost" href="#services">Услуги и цены</a></p></div>
+<form class="calc" id="calc" onsubmit="return false">
+<h2>Сколько стоит зарыбить</h2>
+<label>Вид рыбы<select id="fish"><option value="85" data-min="1">Стерлядь, 85 ₽ за особь</option><option value="120" data-min="5000">Русский осётр, 120 ₽ за особь</option></select></label>
+<label>Количество мальков<input id="qty" type="number" inputmode="numeric" min="1" step="100" value="1000"></label>
+<output id="sum" aria-live="polite">85 000 ₽</output>
+<p id="hint">Цена молоди по каталогу. Итог с доставкой уточним по заявке.</p>
+<a class="btn cta" id="take" href="#request">Заказать этот объём</a>
+</form></div></section>
+
+<section class="wrap" id="services"><h2>Что мы делаем</h2>
+<ul class="offers">
+<li><div><h3>Зарыбление водоёмов</h3><p>Для хозяйств, которым нужна молодь в пруду или водохранилище.</p></div><b>от 65 000 ₽<small>за 1 000 особей</small></b></li>
+<li><div><h3>Ихтиологическое обследование</h3><p>Покажет, какая рыба живёт в водоёме.</p></div><b>от 220 000 ₽<small>за объект</small></b></li>
+<li><div><h3>Научно-исследовательский отлов</h3><p>Щадящие ловушки, замеры и пробы. Рыбу выпускаем обратно.</p></div><b>от 180 000 ₽<small>за выезд до трёх суток</small></b></li>
+<li><div><h3>Доставка рыбы в океанариумы</h3><p>Перевозим живую рыбу партиями.</p></div><b>от 140 000 ₽<small>за партию до 300 кг</small></b></li>
+<li><div><h3>Учебный выезд</h3><p>Студенты учатся определять, измерять и метить рыбу.</p></div><b>35 000 ₽<small>за группу до 12 человек</small></b></li>
+</ul><p>Выезды за пределы Краснодарского края рассчитываем отдельно.</p></section>
+
+<section class="band"><div class="wrap"><h2>Как проходит выезд</h2>
+<ol class="steps"><li><b>Ставим задачу</b>Определяем цель и выбираем участок.</li><li><b>Проверяем разрешения</b>Для охраняемых видов делаем это заранее.</li><li><b>Работаем на месте</b>Ставим щадящие ловушки, измеряем рыбу, берём пробы.</li><li><b>Выпускаем</b>Особи возвращаются в воду.</li></ol></div></section>
+
+<section class="wrap split" id="request"><div><h2>Оставьте заявку</h2>
+<p>Напишите, что нужно и где. Для пруда укажите площадь и среднюю глубину.</p>
+<p class="phone"><a href="tel:+78614151234">+7 (86141) 5-12-34</a></p>
+<p><a href="about.html#files">Презентация и профайл компании</a></p></div>
+<form id="lead" class="lead-form">
+<label>Имя или организация<input name="who" required autocomplete="organization"></label>
+<label>Телефон или почта<input name="contact" required></label>
+<label>Что нужно<textarea name="need" rows="4" required></textarea></label>
+<button class="btn cta">Отправить письмом</button>
+<p>Откроется ваша почтовая программа с готовым письмом на info@tlovrr.ru.</p>
+</form></section>
+<script src="app.js"></script>
 
 </main>
 <footer><div class="wrap">
