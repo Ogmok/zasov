@@ -32,7 +32,9 @@ section.wrap{padding-top:72px}
 header{position:sticky;top:0;z-index:5;background:var(--abyss);border-bottom:1px solid #ffffff1a}
 .bar{display:flex;align-items:center;gap:8px 24px;padding-block:10px}
 .brand{display:flex;gap:10px;align-items:center;font-weight:700;color:#fff;text-decoration:none;white-space:nowrap}
-.brand img{height:40px}
+.logo{display:block;width:auto;height:auto;max-height:52px;max-width:96px;background:#fff;border-radius:12px;padding:5px;box-sizing:content-box}
+footer .logo{max-height:96px;max-width:160px;padding:10px;margin-bottom:12px}
+@media (max-width:760px){header .logo{max-height:42px;max-width:72px}}
 nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto}
 nav a{color:var(--silver);text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{color:#fff;border-color:var(--buoy)}
