@@ -4,61 +4,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#04202a">
 <title>Молодь стерляди и осетра, зарыбление | Тлов редких рыб</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
-<a class="brand" href="index.html"><img src="https://tlov-ryb.lovable.app/__l5e/assets-v1/b184a743-0485-446e-9044-606ec3c4de8f/logo.png" alt="">Тлов редких рыб</a>
-<nav><a href="index.html" aria-current=page>Главная</a><a href="about.html">О компании</a><a href="services.html">Услуги</a><a href="catalog.html">Каталог</a><a href="charter.html">Устав</a><a href="contacts.html">Контакты</a></nav>
-<a class="btn cta" href="index.html#request">Оставить заявку</a>
+<a class="skip" href="#main">К содержимому</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><img src="https://tlov-ryb.lovable.app/__l5e/assets-v1/b184a743-0485-446e-9044-606ec3c4de8f/logo.png" alt="" onerror="this.remove()">Тлов редких рыб</a>
+<nav aria-label="Основное меню"><a href="index.html" aria-current=page>Главная</a><a href="about.html">О компании</a><a href="services.html">Услуги</a><a href="catalog.html">Каталог</a><a href="charter.html">Устав</a><a href="contacts.html">Контакты</a></nav>
+<a class="btn cta head-cta" href="index.html#request">Оставить заявку</a>
 </div></header>
-<main class="home">
+<main id="main">
 
 <section class="hero"><div class="wrap split">
-<div><h1>Молодь стерляди и осетра для вашего водоёма</h1>
+<div class="pitch"><h1>Молодь стерляди и осетра для вашего водоёма</h1>
 <p class="lead">Зарыбляем и обследуем водоёмы для хозяйств и институтов Азово-Черноморского бассейна.</p>
-<p><a class="btn cta" href="#request">Оставить заявку</a> <a class="btn ghost" href="#services">Услуги и цены</a></p></div>
+<p><a class="btn cta" href="#request">Оставить заявку</a> <a class="btn line" href="#catalog">Смотреть молодь</a></p></div>
 <form class="calc" id="calc" onsubmit="return false">
-<h2>Сколько стоит зарыбить</h2>
-<label>Вид рыбы<select id="fish"><option value="85" data-min="1">Стерлядь, 85 ₽ за особь</option><option value="120" data-min="5000">Русский осётр, 120 ₽ за особь</option></select></label>
-<label>Количество мальков<input id="qty" type="number" inputmode="numeric" min="1" step="100" value="1000"></label>
-<output id="sum" aria-live="polite">85 000 ₽</output>
+<h2>Сколько стоит молодь</h2>
+<fieldset><legend>Вид рыбы</legend>
+<label class="pick"><input type="radio" name="fish" value="sterlet" data-price="85" data-min="1" data-name="Стерлядь" checked><span>Стерлядь<small>85 ₽ за особь</small></span></label>
+<label class="pick"><input type="radio" name="fish" value="sturgeon" data-price="120" data-min="5000" data-name="Русский осётр"><span>Русский осётр<small>120 ₽ за особь</small></span></label></fieldset>
+<label for="qty">Количество мальков</label>
+<input id="qty" type="number" inputmode="numeric" min="1" step="100" value="5000">
+<input id="range" type="range" min="1000" max="30000" step="500" value="5000" aria-label="Количество мальков, ползунок">
+<output id="sum" aria-live="polite">425 000 ₽</output>
 <p id="hint">Цена молоди по каталогу. Итог с доставкой уточним по заявке.</p>
-<a class="btn cta" id="take" href="#request">Заказать этот объём</a>
-</form></div></section>
+<a class="btn cta wide" id="take" href="#request">Заказать этот объём</a>
+</form></div>
+<div class="swim"><svg class="fish " viewBox="0 0 540 190" aria-hidden="true">
+<path class="f-body" d="M8 92 C60 88 98 72 142 64 C230 46 350 58 448 90 L520 40 C514 70 500 92 486 104 C496 112 500 124 500 134 C480 122 462 114 446 110 C360 136 240 140 150 120 C112 112 92 104 78 102 C54 100 30 98 8 92Z"/>
+<path class="f-fin" d="M370 62 L412 40 L418 76Z M196 124 C200 148 226 164 252 166 C238 148 232 136 232 126Z M352 130 L378 156 L390 124Z"/>
+<path class="f-mark" d="M143 64L150 55L157 65ZM150 90l5 4l-5 4l-5 -4ZM164 60L171 51L177 61ZM171 92l5 4l-5 4l-5 -4ZM185 57L191 49L198 58ZM191 94l5 4l-5 4l-5 -4ZM206 55L212 47L218 56ZM212 96l4 4l-4 4l-4 -4ZM227 54L233 46L239 55ZM233 97l4 4l-4 4l-4 -4ZM248 54L254 46L259 55ZM254 98l4 3l-4 3l-4 -3ZM269 54L274 47L280 55ZM274 99l4 3l-4 3l-4 -3ZM290 56L295 48L300 56ZM295 100l4 3l-4 3l-4 -3ZM311 58L316 51L321 59ZM316 100l4 3l-4 3l-4 -3ZM332 61L336 54L341 62ZM336 101l3 3l-3 3l-3 -3ZM353 65L357 59L362 66ZM357 100l3 3l-3 3l-3 -3ZM374 70L378 64L382 71ZM378 100l3 3l-3 3l-3 -3ZM395 76L399 70L403 77ZM399 100l3 2l-3 2l-3 -2ZM416 82L419 77L423 83ZM419 99l3 2l-3 2l-3 -2ZM436 90L440 84L444 91ZM440 98l2 2l-2 2l-2 -2Z"/>
+<path class="f-line" d="M150 72 C166 86 166 104 150 118 M78 102 q-4 16 -14 22 M90 104 q-2 18 -10 26 M102 107 q0 16 -6 26"/>
+<circle class="f-eye" cx="112" cy="82" r="5"/></svg></div><svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C200 60 400 0 600 26 S1000 56 1200 20 V60 H0Z"/></svg></section>
 
-<section class="wrap" id="services"><h2>Что мы делаем</h2>
-<ul class="offers">
-<li><div><h3>Зарыбление водоёмов</h3><p>Для хозяйств, которым нужна молодь в пруду или водохранилище.</p></div><b>от 65 000 ₽<small>за 1 000 особей</small></b></li>
-<li><div><h3>Ихтиологическое обследование</h3><p>Покажет, какая рыба живёт в водоёме.</p></div><b>от 220 000 ₽<small>за объект</small></b></li>
-<li><div><h3>Научно-исследовательский отлов</h3><p>Щадящие ловушки, замеры и пробы. Рыбу выпускаем обратно.</p></div><b>от 180 000 ₽<small>за выезд до трёх суток</small></b></li>
-<li><div><h3>Доставка рыбы в океанариумы</h3><p>Перевозим живую рыбу партиями.</p></div><b>от 140 000 ₽<small>за партию до 300 кг</small></b></li>
-<li><div><h3>Учебный выезд</h3><p>Студенты учатся определять, измерять и метить рыбу.</p></div><b>35 000 ₽<small>за группу до 12 человек</small></b></li>
-</ul><p>Выезды за пределы Краснодарского края рассчитываем отдельно.</p></section>
-
-<section class="band"><div class="wrap"><h2>Как проходит выезд</h2>
+<section class="wrap" id="catalog"><h2>Молодь в наличии по каталогу</h2><div class="species">
+<article class="sp"><div class="tank"><svg class="fish " viewBox="0 0 540 190" aria-hidden="true">
+<path class="f-body" d="M8 92 C60 88 98 72 142 64 C230 46 350 58 448 90 L520 40 C514 70 500 92 486 104 C496 112 500 124 500 134 C480 122 462 114 446 110 C360 136 240 140 150 120 C112 112 92 104 78 102 C54 100 30 98 8 92Z"/>
+<path class="f-fin" d="M370 62 L412 40 L418 76Z M196 124 C200 148 226 164 252 166 C238 148 232 136 232 126Z M352 130 L378 156 L390 124Z"/>
+<path class="f-mark" d="M143 64L150 55L157 65ZM150 90l5 4l-5 4l-5 -4ZM164 60L171 51L177 61ZM171 92l5 4l-5 4l-5 -4ZM185 57L191 49L198 58ZM191 94l5 4l-5 4l-5 -4ZM206 55L212 47L218 56ZM212 96l4 4l-4 4l-4 -4ZM227 54L233 46L239 55ZM233 97l4 4l-4 4l-4 -4ZM248 54L254 46L259 55ZM254 98l4 3l-4 3l-4 -3ZM269 54L274 47L280 55ZM274 99l4 3l-4 3l-4 -3ZM290 56L295 48L300 56ZM295 100l4 3l-4 3l-4 -3ZM311 58L316 51L321 59ZM316 100l4 3l-4 3l-4 -3ZM332 61L336 54L341 62ZM336 101l3 3l-3 3l-3 -3ZM353 65L357 59L362 66ZM357 100l3 3l-3 3l-3 -3ZM374 70L378 64L382 71ZM378 100l3 3l-3 3l-3 -3ZM395 76L399 70L403 77ZM399 100l3 2l-3 2l-3 -2ZM416 82L419 77L423 83ZM419 99l3 2l-3 2l-3 -2ZM436 90L440 84L444 91ZM440 98l2 2l-2 2l-2 -2Z"/>
+<path class="f-line" d="M150 72 C166 86 166 104 150 118 M78 102 q-4 16 -14 22 M90 104 q-2 18 -10 26 M102 107 q0 16 -6 26"/>
+<circle class="f-eye" cx="112" cy="82" r="5"/></svg></div><h3>Стерлядь</h3>
+<dl><div><dt>Масса особи</dt><dd>5–10 г</dd></div><div><dt>Происхождение</dt><dd>аквакультура</dd></div><div><dt>Цена</dt><dd class="price">85 ₽</dd></div></dl>
+<a class="btn" href="index.html?fish=sterlet#calc">Посчитать стоимость</a></article>
+<article class="sp"><div class="tank"><svg class="fish " viewBox="0 0 540 190" aria-hidden="true">
+<path class="f-body" d="M30 100 C52 90 84 68 128 56 C220 30 350 46 446 90 L522 34 C516 70 502 94 486 106 C498 116 504 128 504 140 C482 126 462 116 444 112 C360 150 230 158 140 132 C100 122 64 116 30 100Z"/>
+<path class="f-fin" d="M370 62 L412 40 L418 76Z M196 124 C200 148 226 164 252 166 C238 148 232 136 232 126Z M352 130 L378 156 L390 124Z"/>
+<path class="f-mark" d="M128 56L138 44L148 57ZM138 88l7 6l-7 6l-7 -6ZM156 51L165 40L175 52ZM165 91l7 6l-7 6l-7 -6ZM183 48L193 37L202 49ZM193 93l6 5l-6 5l-6 -5ZM211 47L220 36L228 48ZM220 95l6 5l-6 5l-6 -5ZM239 47L247 36L255 48ZM247 97l6 5l-6 5l-6 -5ZM267 48L274 38L282 49ZM274 98l5 5l-5 5l-5 -5ZM294 51L302 42L309 52ZM302 99l5 4l-5 4l-5 -4ZM322 56L329 47L336 57ZM329 99l5 4l-5 4l-5 -4ZM350 62L356 54L363 63ZM356 99l4 4l-4 4l-4 -4ZM378 70L383 62L389 71ZM383 99l4 4l-4 4l-4 -4ZM405 79L411 72L416 80ZM411 98l4 3l-4 3l-4 -3ZM433 90L438 83L443 91ZM438 97l4 3l-4 3l-4 -3Z"/>
+<path class="f-line" d="M150 72 C166 86 166 104 150 118 M78 102 q-4 16 -14 22 M90 104 q-2 18 -10 26 M102 107 q0 16 -6 26"/>
+<circle class="f-eye" cx="112" cy="82" r="5"/></svg></div><h3>Русский осётр</h3>
+<dl><div><dt>Масса особи</dt><dd>3–5 г</dd></div><div><dt>Минимальная партия</dt><dd>5 000 особей</dd></div><div><dt>Цена</dt><dd class="price">120 ₽</dd></div></dl>
+<a class="btn" href="index.html?fish=sturgeon#calc">Посчитать стоимость</a></article>
+</div></section>
+<section class="wrap" id="services"><h2>Услуги и цены</h2><ul class="offers"><li id="stock"><div><h3>Зарыбление водоёмов</h3><p>Для хозяйств, которым нужна молодь в пруду или водохранилище.</p></div><b>от 65 000 ₽<small>за 1 000 особей</small></b><a class="ask" href="index.html?need=Зарыбление водоёмов#request">Заказать<span class="sr"> услугу «Зарыбление водоёмов»</span></a></li><li id="survey"><div><h3>Ихтиологическое обследование</h3><p>Покажет, какая рыба живёт в водоёме.</p></div><b>от 220 000 ₽<small>за объект</small></b><a class="ask" href="index.html?need=Ихтиологическое обследование#request">Заказать<span class="sr"> услугу «Ихтиологическое обследование»</span></a></li><li id="catch"><div><h3>Научно-исследовательский отлов</h3><p>Щадящие ловушки, замеры и пробы. Рыбу выпускаем обратно.</p></div><b>от 180 000 ₽<small>за выезд до трёх суток</small></b><a class="ask" href="index.html?need=Научно-исследовательский отлов#request">Заказать<span class="sr"> услугу «Научно-исследовательский отлов»</span></a></li><li id="delivery"><div><h3>Доставка рыбы в океанариумы</h3><p>Перевозим живую рыбу партиями.</p></div><b>от 140 000 ₽<small>за партию до 300 кг</small></b><a class="ask" href="index.html?need=Доставка рыбы в океанариумы#request">Заказать<span class="sr"> услугу «Доставка рыбы в океанариумы»</span></a></li><li id="study"><div><h3>Учебный выезд</h3><p>Студенты учатся определять, измерять и метить рыбу.</p></div><b>35 000 ₽<small>за группу до 12 человек</small></b><a class="ask" href="index.html?need=Учебный выезд#request">Заказать<span class="sr"> услугу «Учебный выезд»</span></a></li></ul><p>Цены ориентировочные. Выезды за пределы Краснодарского края рассчитываем отдельно.</p></section>
+<section class="deep"><div class="wrap"><h2>Как проходит выезд</h2>
 <ol class="steps"><li><b>Ставим задачу</b>Определяем цель и выбираем участок.</li><li><b>Проверяем разрешения</b>Для охраняемых видов делаем это заранее.</li><li><b>Работаем на месте</b>Ставим щадящие ловушки, измеряем рыбу, берём пробы.</li><li><b>Выпускаем</b>Особи возвращаются в воду.</li></ol></div></section>
-
-<section class="wrap split" id="request"><div><h2>Оставьте заявку</h2>
-<p>Напишите, что нужно и где. Для пруда укажите площадь и среднюю глубину.</p>
+<section class="wrap split top"><div><h2>Частые вопросы</h2></div><div class="faq"><details><summary>Есть ли минимальная партия?</summary><p>Для русского осетра это 5 000 особей.</p></details><details><summary>Что нужно знать о моём пруде?</summary><p>Его площадь и среднюю глубину. Укажите их в заявке.</p></details><details><summary>Выезжаете за пределы Краснодарского края?</summary><p>Да, такие выезды рассчитываем отдельно.</p></details><details><summary>Что происходит с рыбой после исследования?</summary><p>Мы измеряем её, берём пробы и выпускаем обратно.</p></details><details><summary>Как вы работаете с охраняемыми видами?</summary><p>Перед работами заранее проверяем наличие разрешений.</p></details></div></section>
+<section class="wrap" id="request"><div class="request"><div><h2>Оставьте заявку</h2>
+<p>Напишите, что нужно и где будут работы.</p>
 <p class="phone"><a href="tel:+78614151234">+7 (86141) 5-12-34</a></p>
 <p><a href="about.html#files">Презентация и профайл компании</a></p></div>
-<form id="lead" class="lead-form">
+<form id="lead">
 <label>Имя или организация<input name="who" required autocomplete="organization"></label>
 <label>Телефон или почта<input name="contact" required></label>
 <label>Что нужно<textarea name="need" rows="4" required></textarea></label>
-<button class="btn cta">Отправить письмом</button>
-<p>Откроется ваша почтовая программа с готовым письмом на info@tlovrr.ru.</p>
-</form></section>
-<script src="app.js"></script>
+<button class="btn cta wide">Отправить письмом</button>
+<p class="small">Откроется ваша почтовая программа с готовым письмом на info@tlovrr.ru.</p>
+</form></div></section>
+<section class="wrap"><h2>Новости</h2><div class="news">
+<article><time datetime="2026-12-18">18 декабря</time><p>Подготовили <a href="about.html#files">презентацию для партнёров</a> к выставке в Токио.</p></article>
+<article><time datetime="2026-12-10">10 декабря</time><p>Открыта запись на учебные выезды для групп до 12 человек.</p></article>
+<article><time datetime="2026-12-02">2 декабря</time><p>В <a href="catalog.html">каталог</a> добавлены масса молоди и цены.</p></article></div></section>
 
 </main>
 <footer><div class="wrap">
-<p>ООО «Тлов редких рыб», учебный проект, 2026<br>353460, г. Геленджик, ул. Кирова, 27, офис 3<br>+7 (86141) 5-12-34 · <a href="mailto:info@tlovrr.ru">info@tlovrr.ru</a></p>
+<div class="foot"><div><p class="big">Тлов редких рыб</p><p>Исследования водоёмов, зарыбление, молодь стерляди и русского осетра.</p></div>
+<div><p>353460, г. Геленджик,<br>ул. Кирова, 27, офис 3</p></div>
+<div><p><a href="tel:+78614151234">+7 (86141) 5-12-34</a><br><a href="mailto:info@tlovrr.ru">info@tlovrr.ru</a></p></div></div>
+<p class="small">© 2026 ООО «Тлов редких рыб», учебный проект</p>
 <p class="note">Выполнено в условиях деловой игры по экономической информатике</p>
 </div></footer>
+<div class="dock"><a class="btn line" href="tel:+78614151234">Позвонить</a><a class="btn cta" href="index.html#request">Оставить заявку</a></div>
+<script src="app.js"></script>
 </body>
 </html>
